@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Activity5.test/Activity5.test.csproj" />
+  <Project Path="Activity5/Activity5.csproj" />
+</Solution>
